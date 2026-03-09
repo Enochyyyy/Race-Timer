@@ -1,6 +1,6 @@
 # Race Timer Web App
 
-This project is a lightweight, accessible race timing web application designed for use by volunteers during sporting events. It allows users to start a race, record bib numbers as participants finish, manage and upload results, and operate fully offline when necessary. The application design was influenced by Parkrun Virtual Volunteer app and prioritises clarity, simplicity, and offline reliability.
+This project is a lightweight, accessible race timing web application for volunteers at sporting events. Users can start races, record finishing bib numbers, manage and upload results, and operate the app fully offline if needed. Inspired by the Parkrun Virtual Volunteer app, the design prioritises clarity, simplicity, and offline reliability.
 
 ---
 
@@ -46,9 +46,10 @@ This project is a lightweight, accessible race timing web application designed f
 
 Modern development tools and resources were used throughout the project to accelerate iteration and improve code quality. A strong emphasis was placed on:
 
-- Careful alignment with the coursework brief
-- Ensuring all features function correctly in offline and online environments
-- Prioritising accessibility, maintainability, and performance throughout the implementation
+- User error prevention and reversal
+- Funtionality in offline and online environments
+- Accessibility
+- Maintainability
 
 ---
 
@@ -70,6 +71,6 @@ Modern development tools and resources were used throughout the project to accel
 
 ## Final Details
 
-This web application was developed for the **M30237 – Web Programming (FHEQ 5)** module at the University of Portsmouth. Designed and implemented independently with attention to real-world usability and the standards of a production-grade digital timing solution.
+This web application was developed independently for the **M30237 – Web Programming (FHEQ 5)** module at the University of Portsmouth, with a focus on usability and production-grade standards for digital timing solutions.
 
 ---
