@@ -68,13 +68,8 @@ Modern development tools and resources were used throughout the project to accel
 
 ---
 
-## Author
+## Final Details
 
-This web application was developed for the **M30237 – Web Programming (FHEQ 5)** module at the University of Portsmouth. Submission for the 2025 referral/deferral assessment. Designed and implemented independently with attention to real-world usability and the standards of a production-grade digital timing solution.
+This web application was developed for the **M30237 – Web Programming (FHEQ 5)** module at the University of Portsmouth. Designed and implemented independently with attention to real-world usability and the standards of a production-grade digital timing solution.
 
 ---
-
-## Conclusion
-
-The Race Timer Web App meets or exceeds all core requirements of the coursework brief. It is designed to perform reliably under pressure, whether offline or online, and includes thoughtful usability and error-prevention features. The structure and implementation prioritise maintainability and future extensibility while remaining simple and robust for real-world volunteer use.
-
