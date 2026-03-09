@@ -48,7 +48,6 @@ Modern development tools and resources were used throughout the project to accel
 
 - Careful alignment with the coursework brief
 - Ensuring all features function correctly in offline and online environments
-- Avoiding overreliance on automated code suggestions by verifying and improving each logic block manually
 - Prioritising accessibility, maintainability, and performance throughout the implementation
 
 ---
