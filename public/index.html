@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Race Timer</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Race Timer</h1>
+    <div id="raceTimerDisplay" style="font-size: 1.5em; font-weight: bold; margin-bottom: 10px;"></div>
+    <button id="startButton">Start Race</button>
+    <button id="stopButton">Stop Race</button>
+    <button id="recordButton">Record Finish</button>
+    <button id="undoButton" class="main-button">Undo Last Record</button>
+    <span id="syncBadge" class="badge"></span>
+    <button id="uploadButton">Upload Results</button>
+    <button id="clearButton">Clear Results</button>
+    <p id="statusIndicator" style="font-weight: bold; margin-top: 10px;"></p>
+    <ul id="finishList"></ul>
+  </main>
+</body>
+</html>
